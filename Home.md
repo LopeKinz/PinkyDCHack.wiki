@@ -6,7 +6,7 @@ Pages :
 
 2.How to use
 
-3.Encryption Password lost\n
+3.Encryption Password lost
 
 
 
